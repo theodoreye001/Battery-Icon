@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Battery Shell with rounded corner -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 30,36 C 30,36 72,36 72,36 C 76.4,36 80,39.6 80,44 C 80,44 80,64 80,64 C 80,68.4 76.4,72 72,72 C 72,72 30,72 30,72 C 25.6,72 22,68.4 22,64 C 22,64 22,44 22,44 C 22,39.6 25.6,36 30,36 Z" />
+    
+    <!-- Battery positive terminal (cap) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 85,47 C 85,47 85,61 85,61 C 87.2,61 89,59.2 89,57 C 89,57 89,51 89,51 C 89,48.8 87.2,47 85,47 Z" />
+    
+    <!-- Power Liquid Indicator / lightning bolt inner -->
+    <path
+        android:fillColor="#34C759"
+        android:pathData="M 53,42 L 39,55 L 49,55 L 43,68 L 59,51 L 49,51 Z" />
+</vector>

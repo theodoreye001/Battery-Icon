@@ -1,0 +1,6 @@
+{
+  "name": "Battery Capsule Widget",
+  "description": "胶囊桌面电量小组件，横向圆角胶囊样式，支持设置自定义低电量阈值、胶囊主题配色、电池图标与百分号显示等功能，完美适配桌面 4x1 尺寸显示。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

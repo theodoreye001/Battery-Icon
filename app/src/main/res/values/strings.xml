@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">胶囊电量</string>
+    <string name="widget_name">4x1 胶囊电量</string>
+    <string name="widget_description">极简主义横向胶囊电量状态控制台。</string>
+    <string name="title_settings">小组件个性化设置</string>
+    <string name="title_preview">效果实时预览</string>
+    <string name="show_percent">显示电量百分号 (%)</string>
+    <string name="show_icon">显示电池指示图标</string>
+    <string name="low_battery_threshold">低电量预警阈值</string>
+    <string name="capsule_theme">胶囊主题配色</string>
+    <string name="save_settings">应用此设置并刷新桌面</string>
+    <string name="settings_saved">设置已成功应用到桌面小组件！</string>
+    
+    <string name="theme_dynamic">动态智能 (高绿/中黄/低红)</string>
+    <string name="theme_neon">极客荧光绿 (Neon Green)</string>
+    <string name="theme_cyber_pink">赛博幻彩粉 (Cyberpunk Pink)</string>
+    <string name="theme_cool_blue">极寒深海蓝 (Deep Blue)</string>
+    <string name="theme_gold">流金奢华黄 (Luxury Gold)</string>
+</resources>
